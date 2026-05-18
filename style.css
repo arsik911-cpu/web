@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+header {
+  background: #1f3a5f;
+  color: white;
+  padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-right: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;   /* ВАЖЛИВО */
+    padding: 6px 10px;
+}
+
+nav a:hover {
+    background-color: #1abc9c;
+    border-radius: 5px;
+}
+
+main {
+  padding: 20px;
+}
+
+footer {
+  background: #eee;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Praro 250 */
+img.center-img {
+    display: block;
+    margin: 20px auto;   /* Вирівнює по центру та робить відступи від тексту */
+    width: 100%;         /* Розтягує картинку на всю ширину білого поля контенту */
+    max-width: 100%;     /* Слідкує, щоб фотографія не виходила за межі сайту */
+    height: auto;        /* Зберігає оригінальні пропорції позашляховика */
+    border-radius: 8px;  /* Додає акуратні заокруглені кути */
+}
+
+/* Prado 150 */
+img.center-img {
+    display: block;
+    margin: 20px auto;      /* Центрує по горизонталі та робить відступи */
+    max-width: 750px;       /* Обмежує максимальну ширину, щоб фото не було занадто великим */
+    width: 100%;            /* Дозволяє картинці стискатися на екранах телефонів */
+    height: auto;           /* Зберігає правильні пропорції автомобіля */
+    border-radius: 8px;      /* Закруглені кути для сучасного вигляду */
+}
+
+
